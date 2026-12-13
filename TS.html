@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taylor Swift - Music Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h1>🎵 Taylor Swift</h1>
+        <p>Music Artist & Album Discography Archive</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Biography</a>
+            <a href="#albums">Albums</a>
+            <a href="#discography">Discography</a>
+            <a href="#fanclub">Fan Club</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <h2>Welcome to Taylor Swift's Music World</h2>
+        <p>Explore albums, songs and the musical journey of Taylor Swift.</p>
+        <a href="#albums" class="btn">Explore Albums</a>
+    </section>
+
+    <!-- Biography -->
+    <section id="about">
+        <h2>About Taylor Swift</h2>
+
+        <div class="about-box">
+            <p>
+                Taylor Swift is an American singer-songwriter known
+                for her storytelling, songwriting and musical creativity.
+                She was born on December 13, 1989, in Pennsylvania, USA.
+            </p>
+
+            <p>
+                She started her career in country music and later explored
+                pop, folk and alternative music. Her albums have received
+                worldwide recognition and numerous awards.
+            </p>
+
+            <p>
+                Taylor Swift is one of the most influential artists
+                in modern music.
+            </p>
+        </div>
+    </section>
+
+    <!-- Albums -->
+    <section id="albums">
+        <h2>Popular Albums</h2>
+
+        <div class="album-container">
+
+            <div class="album-card">
+                <h3>Taylor Swift</h3>
+                <p>Released: 2006</p>
+                <button onclick="showTracks('taylor')">
+                    View Tracks
+                </button>
+            </div>
+
+            <div class="album-card">
+                <h3>1989</h3>
+                <p>Released: 2014</p>
+                <button onclick="showTracks('1989')">
+                    View Tracks
+                </button>
+            </div>
+
+            <div class="album-card">
+                <h3>Reputation</h3>
+                <p>Released: 2017</p>
+                <button onclick="showTracks('reputation')">
+                    View Tracks
+                </button>
+            </div>
+
+            <div class="album-card">
+                <h3>Midnights</h3>
+                <p>Released: 2022</p>
+                <button onclick="showTracks('midnights')">
+                    View Tracks
+                </button>
+            </div>
+
+        </div>
+
+        <div id="track-display">
+            <h3>Album Tracklist</h3>
+            <p>Select an album to view its songs.</p>
+        </div>
+    </section>
+
+    <!-- Discography Table -->
+    <section id="discography">
+        <h2>Album Discography</h2>
+
+        <table>
+            <tr>
+                <th>S.No</th>
+                <th>Album Name</th>
+                <th>Release Year</th>
+                <th>Record Label</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Taylor Swift</td>
+                <td>2006</td>
+                <td>Big Machine Records</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>1989</td>
+                <td>2014</td>
+                <td>Big Machine Records</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Reputation</td>
+                <td>2017</td>
+                <td>Big Machine Records</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Midnights</td>
+                <td>2022</td>
+                <td>Republic Records</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Fan Club Form -->
+    <section id="fanclub">
+        <h2>Join Taylor Swift Fan Club 💖</h2>
+
+        <form id="fanForm">
+
+            <label>Full Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label>Favorite Album:</label>
+            <select id="album" required>
+                <option value="">Select an album</option>
+                <option>Taylor Swift</option>
+                <option>1989</option>
+                <option>Reputation</option>
+                <option>Midnights</option>
+            </select>
+
+            <label>Why do you like Taylor Swift?</label>
+            <textarea id="reason"
+                      placeholder="Write your opinion..."
+                      required></textarea>
+
+            <button type="submit">Join Fan Club</button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Feedback -->
+    <section id="feedback">
+        <h2>Give Your Feedback</h2>
+
+        <form id="feedbackForm">
+
+            <label>Your Rating:</label>
+
+            <select id="rating" required>
+                <option value="">Select Rating</option>
+                <option>Excellent</option>
+                <option>Very Good</option>
+                <option>Good</option>
+                <option>Average</option>
+            </select>
+
+            <label>Your Feedback:</label>
+            <textarea id="comments"
+                      placeholder="Enter your feedback..."
+                      required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+        <p id="feedbackMessage"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Taylor Swift Music Archive</p>
+        <p>Created for College Academic Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #8e44ad, #e84393);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe0f0;
+}
+
+/* Home */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #f8c8dc, #d8b4fe);
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #8e44ad;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Sections */
+section {
+    padding: 45px 8%;
+}
+
+section h2 {
+    text-align: center;
+    color: #a83279;
+    margin-bottom: 25px;
+}
+
+/* Biography */
+.about-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.about-box p {
+    margin-bottom: 15px;
+}
+
+/* Albums */
+.album-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.album-card {
+    background: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+    transition: 0.3s;
+}
+
+.album-card:hover {
+    transform: translateY(-7px);
+}
+
+.album-card h3 {
+    color: #8e44ad;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #e84393;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #8e44ad;
+}
+
+/* Tracklist */
+#track-display {
+    background: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#track-display ol {
+    padding-left: 25px;
+}
+
+#track-display li {
+    padding: 5px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 13px;
+    text-align: center;
+}
+
+th {
+    background: #a83279;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #fce4ec;
+}
+
+/* Forms */
+form {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
+#message, #feedbackMessage {
+    text-align: center;
+    color: #8e44ad;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background: #5b2c6f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
